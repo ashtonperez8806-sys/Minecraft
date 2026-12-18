@@ -1,0 +1,16 @@
+{
+  "name": "minecraft-bedrock-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "bedrock-protocol": "^3.62.0"
+  }
+}
